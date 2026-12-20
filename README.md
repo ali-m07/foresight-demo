@@ -2,7 +2,7 @@
 
 **Explore alternative futures, compare strategic options and trace a preferred outcome back to the next decision.**
 
-[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=fYUGmNRo#methods)
+[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=B-my0huV#methods)
 
 Madar is an English and Persian research prototype for strategy teams, foresight practitioners and workshop facilitators. This repository contains the public demonstration build. The demo runs in your browser and includes a synthetic energy investment case.
 
@@ -48,6 +48,17 @@ The public build includes third-party notices for [Lucide](lucide.txt), [Vazirma
 
 English is the default for new visitors. The language switch remembers a previous selection. Open the radar and choose a sector or change the distance measure. Select a point to inspect its observations, source and scores. Edit the signal and expand **Evidence review** to assign an owner, add a due date or place it on the watchlist. The Horizon scan page can filter records due for review. Use Ctrl+K to find a page, signal or method.
 
-**AI insights** compares four one-step forecasting models against past observations, groups similar trend shapes and flags unusual recent changes. Check the error against the persistence baseline and inspect the number of evaluation periods before acting. The decision sensitivity panel identifies individual score changes that would alter the recommended strategy. These analyses use project data only. The demonstration does not include a live external news feed or a generative chat service.
+**AI insights** compares four one-step forecasting models against past observations, groups similar trend shapes and flags unusual recent changes. Check the error against the persistence baseline and inspect the number of evaluation periods before acting. The decision sensitivity panel identifies individual score changes that would alter the recommended strategy. These analyses use project data only. Live public observations and optional on-device generation are described below.
 
 The hosted demo retains up to twelve project revisions in browser storage, subject to quota. Restoring one creates a new save. Export important work before clearing site data.
+
+
+## Public data and generation
+
+Open **Data bank** for annual [World Development Indicators](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators) from the World Bank and its data contributors. Madar selects six percentage indicators and sixteen economies or aggregates, omits missing observations and rounds to five decimal places. Review the original indicator documentation and [World Bank data licences](https://datacatalog.worldbank.org/public-licenses) before reuse. A saved snapshot is labelled whenever the API is unavailable. The retrieval date may differ from both the provider update and the last observed year.
+
+Select **Add to radar** to import the most recent contiguous annual sequence. New entries start at neutral ratings of five and require analyst review. Select **Sync** to replace the observations for that series. Check whether a change affects the selected axes. Events come separately from the [USGS earthquake feed](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php). The page checks magnitude 4.5 and above for the previous day every five minutes while visible. This is a research feed, not an emergency warning service.
+
+Open **AI insights** and select **Generate draft** to request English review questions. The first request loads [SmolLM2 135M Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) weights from Hugging Face and the inference runtime from the demo. Allow approximately 220 MB of network transfer and additional working memory. Generation uses WebAssembly on this device. The hosting and model providers see network requests for public assets. The demo does not send the question or project evidence to the model provider. The model can produce inaccurate, repetitive or unsupported statements. Compare every claim against the records before using it.
+
+Runtime notices are included for [Transformers.js](transformers.txt) and [ONNX Runtime](onnxruntime.txt).
