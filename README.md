@@ -2,7 +2,7 @@
 
 **Explore alternative futures, compare strategic options and trace a preferred outcome back to the next decision.**
 
-[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=B98weU4D#methods)
+[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=BJnsPbAD#methods)
 
 Madar is an English and Persian research prototype for strategy teams, foresight practitioners and workshop facilitators. This repository contains the public demonstration build. The demo runs in your browser and includes a synthetic energy investment case.
 
