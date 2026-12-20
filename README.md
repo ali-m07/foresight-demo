@@ -2,7 +2,7 @@
 
 **Explore alternative futures, compare strategic options and trace a preferred outcome back to the next decision.**
 
-[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=853e10e#methods)
+[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=fYUGmNRo#methods)
 
 Madar is an English and Persian research prototype for strategy teams, foresight practitioners and workshop facilitators. This repository contains the public demonstration build. The demo runs in your browser and includes a synthetic energy investment case.
 
@@ -42,4 +42,12 @@ Use non-sensitive test data. The public demo keeps the project and up to three r
 
 The [UK Government Futures Toolkit](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts) introduces facilitated foresight practice. The [Ali Mansouri method catalogue](https://dralima.ir/methods/) provides additional material on corporate foresight, futures wheels and backcasting. See the references inside each method for its specific context.
 
-The public build includes third-party notices for [Lucide](lucide.txt) and [Vazirmatn](vazirmatn.txt).
+The public build includes third-party notices for [Lucide](lucide.txt), [Vazirmatn](vazirmatn.txt) and [Manrope](manrope.txt).
+
+## Signal review and AI insights
+
+English is the default for new visitors. The language switch remembers a previous selection. Open the radar and choose a sector or change the distance measure. Select a point to inspect its observations, source and scores. Edit the signal and expand **Evidence review** to assign an owner, add a due date or place it on the watchlist. The Horizon scan page can filter records due for review. Use Ctrl+K to find a page, signal or method.
+
+**AI insights** compares four one-step forecasting models against past observations, groups similar trend shapes and flags unusual recent changes. Check the error against the persistence baseline and inspect the number of evaluation periods before acting. The decision sensitivity panel identifies individual score changes that would alter the recommended strategy. These analyses use project data only. The demonstration does not include a live external news feed or a generative chat service.
+
+The hosted demo retains up to twelve project revisions in browser storage, subject to quota. Restoring one creates a new save. Export important work before clearing site data.
