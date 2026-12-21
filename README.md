@@ -2,7 +2,7 @@
 
 **Explore alternative futures, compare strategic options and trace a preferred outcome back to the next decision.**
 
-[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=BJnsPbAD#methods)
+[Launch the interactive workbench](https://ali-m07.github.io/foresight-demo/?v=BaQ88Rps#methods)
 
 Madar is an English and Persian research prototype for strategy teams, foresight practitioners and workshop facilitators. This repository contains the public demonstration build. The demo runs in your browser and includes a synthetic energy investment case.
 
@@ -15,11 +15,11 @@ Imagine an energy provider deciding whether to invest immediately, expand in sta
 3. In **Scenarios**, examine the two selected drivers. Check whether each can plausibly move independently of the other. Describe the four combinations before scoring the strategies.
 4. In **Stress test**, compare the alternatives on a common scale from 0 to 100. Higher values indicate better outcomes. For each future, the tool calculates the difference between an option and the best available option. It ranks strategies by their largest such difference, starting with the smallest.
 5. In **Roadmap**, define the target, measurement unit and present value. Add the final action first, then the prerequisites that must precede it. Check the resulting schedule with the people responsible for delivery.
-6. In **Executive report**, print the project or download a JSON copy. Standalone method results have their own downloads.
+6. In **Executive report**, print the project or download a CSV spreadsheet. Standalone method results have their own downloads.
 
 ## Explore the method library
 
-The library combines **48 calculation tools and 17 guided workshops**. Each entry describes its scope, links to background reading and opens with editable example data. Select **Run & save** to record a result. Tables and lists use JSON syntax. Array indices start at zero.
+The library combines **48 calculation tools and 17 guided workshops**. Each entry describes its scope, links to background reading and opens with editable example data. Select **Run & save** to record a result. Edit named fields, add rows or adjust table dimensions, then review the inputs before saving.
 
 | Question | Suggested starting point |
 |---|---|
@@ -62,3 +62,8 @@ Select **Add to radar** to import the most recent contiguous annual sequence. Ne
 Open **AI insights** and select **Generate draft** to request English review questions. The first request loads [SmolLM2 135M Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) weights from Hugging Face and the inference runtime from the demo. Allow approximately 220 MB of network transfer and additional working memory. Generation uses WebAssembly on this device. The hosting and model providers see network requests for public assets. The demo does not send the question or project evidence to the model provider. The model can produce inaccurate, repetitive or unsupported statements. Compare every claim against the records before using it.
 
 Runtime notices are included for [Transformers.js](transformers.txt) and [ONNX Runtime](onnxruntime.txt).
+
+
+## Guided method sessions
+
+Choose a method, edit the example, select **Review inputs**, then **Run & save**. The first screen uses ordinary form fields, selectable dependencies and editable tables. The second screen lets you check the values and return to make changes. Results appear as labelled values and tables. Select **Download spreadsheet** for a UTF-8 CSV file containing the inputs and results. The recent runs selector reopens a previous calculation. Signals use separate steps for sources, ratings and chronological observations. Strategies use a name followed by four scenario scores.
